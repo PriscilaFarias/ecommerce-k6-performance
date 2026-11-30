@@ -1,0 +1,10 @@
+{
+  "name": "ecommerce-k6-performance",
+  "version": "1.0.0",
+  "description": "Testes de performance com K6 para a API E-commerce Performance Lab",
+  "scripts": {
+    "test:smoke": "k6 run test/k6/tests/smoke.test.js",
+    "test:closed": "k6 run --summary-export=test/k6/reports/closed-model-summary.json test/k6/tests/closed-model.test.js",
+    "test:open": "k6 run --summary-export=test/k6/reports/open-model-summary.json test/k6/tests/open-model.test.js"
+  }
+}
