@@ -1,0 +1,825 @@
+﻿k6.exe : time="2026-11-30T20:14:59-03:00" level=warning msg="SSLKEYLOGFILE was specified, logging TLS connection keys 
+to '\\\\.\\avgMonFltProxy\\cb55bf96fb6cc325'..." test_path="file:///C:/Users/Usuario/Downloads/ecommerce-k6-performance
+/ecommerce-k6-performance/test/k6/tests/open-model.test.js"
+No linha:6 caractere:1
++ & "C:\Program Files\k6\k6.exe" run test/k6/tests/open-model.test.js > ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (time="2026-11-3...-model.test.js":String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: test/k6/tests/open-model.test.js
+ web dashboard: http://127.0.0.1:5665
+        output: -
+
+     scenarios: (100.00%) 3 scenarios, 700 max VUs, 2m20s max duration (incl. graceful stop):
+              * compra: Up to 3.00 iterations/s for 1m50s over 3 stages (maxVUs: 30-200, exec: purchaseScenario, gracefulStop: 30s)
+              * minha_conta: Up to 2.00 iterations/s for 1m50s over 3 stages (maxVUs: 20-100, exec: accountScenario, gracefulStop: 30s)
+              * navegacao: Up to 6.00 iterations/s for 1m50s over 3 stages (maxVUs: 50-400, exec: browseScenario, gracefulStop: 30s)
+
+time="2026-11-30T20:14:59-03:00" level=info msg="setup: 50 categorias e 300 produtos carregados" source=console
+
+running (0m01.0s), 000/100 VUs, 0 complete and 0 interrupted iterations
+compra        [   1% ] 000/030 VUs  0m00.7s/1m50s  0.22 iters/s
+minha_conta   [   1% ] 000/020 VUs  0m00.7s/1m50s  0.18 iters/s
+navegacao     [   1% ] 000/050 VUs  0m00.7s/1m50s  0.32 iters/s
+
+running (0m02.0s), 000/100 VUs, 0 complete and 0 interrupted iterations
+compra        [   2% ] 000/030 VUs  0m01.7s/1m50s  0.22 iters/s
+minha_conta   [   2% ] 000/020 VUs  0m01.7s/1m50s  0.18 iters/s
+navegacao     [   2% ] 000/050 VUs  0m01.7s/1m50s  0.32 iters/s
+
+running (0m03.0s), 000/100 VUs, 0 complete and 0 interrupted iterations
+compra        [   2% ] 000/030 VUs  0m02.7s/1m50s  0.22 iters/s
+minha_conta   [   2% ] 000/020 VUs  0m02.7s/1m50s  0.18 iters/s
+navegacao     [   2% ] 000/050 VUs  0m02.7s/1m50s  0.32 iters/s
+
+running (0m04.0s), 001/100 VUs, 0 complete and 0 interrupted iterations
+compra        [   3% ] 000/030 VUs  0m03.7s/1m50s  0.22 iters/s
+minha_conta   [   3% ] 000/020 VUs  0m03.7s/1m50s  0.18 iters/s
+navegacao     [   3% ] 001/050 VUs  0m03.7s/1m50s  0.76 iters/s
+
+running (0m05.0s), 003/100 VUs, 0 complete and 0 interrupted iterations
+compra        [   4% ] 001/030 VUs  0m04.7s/1m50s  0.54 iters/s
+minha_conta   [   4% ] 000/020 VUs  0m04.7s/1m50s  0.18 iters/s
+navegacao     [   4% ] 002/050 VUs  0m04.7s/1m50s  0.99 iters/s
+
+running (0m06.0s), 005/100 VUs, 0 complete and 0 interrupted iterations
+compra        [   5% ] 001/030 VUs  0m05.7s/1m50s  0.54 iters/s
+minha_conta   [   5% ] 001/020 VUs  0m05.7s/1m50s  0.44 iters/s
+navegacao     [   5% ] 003/050 VUs  0m05.7s/1m50s  1.18 iters/s
+
+running (0m07.0s), 007/100 VUs, 0 complete and 0 interrupted iterations
+compra        [   6% ] 002/030 VUs  0m06.7s/1m50s  0.70 iters/s
+minha_conta   [   6% ] 001/020 VUs  0m06.7s/1m50s  0.44 iters/s
+navegacao     [   6% ] 004/050 VUs  0m06.7s/1m50s  1.34 iters/s
+
+running (0m08.0s), 008/100 VUs, 0 complete and 0 interrupted iterations
+compra        [   7% ] 002/030 VUs  0m07.7s/1m50s  0.70 iters/s
+minha_conta   [   7% ] 001/020 VUs  0m07.7s/1m50s  0.44 iters/s
+navegacao     [   7% ] 005/050 VUs  0m07.7s/1m50s  1.48 iters/s
+
+running (0m09.0s), 012/100 VUs, 0 complete and 0 interrupted iterations
+compra        [   8% ] 003/030 VUs  0m08.7s/1m50s  0.83 iters/s
+minha_conta   [   8% ] 002/020 VUs  0m08.7s/1m50s  0.57 iters/s
+navegacao     [   8% ] 007/050 VUs  0m08.7s/1m50s  1.73 iters/s
+
+running (0m10.0s), 016/100 VUs, 0 complete and 0 interrupted iterations
+compra        [   9% ] 004/030 VUs  0m09.7s/1m50s  0.95 iters/s
+minha_conta   [   9% ] 003/020 VUs  0m09.7s/1m50s  0.68 iters/s
+navegacao     [   9% ] 009/050 VUs  0m09.7s/1m50s  1.95 iters/s
+
+running (0m11.0s), 018/100 VUs, 1 complete and 0 interrupted iterations
+compra        [  10% ] 005/030 VUs  0m10.7s/1m50s  1.05 iters/s
+minha_conta   [  10% ] 003/020 VUs  0m10.7s/1m50s  0.68 iters/s
+navegacao     [  10% ] 010/050 VUs  0m10.7s/1m50s  2.14 iters/s
+
+running (0m12.0s), 021/100 VUs, 2 complete and 0 interrupted iterations
+compra        [  11% ] 005/030 VUs  0m11.7s/1m50s  1.14 iters/s
+minha_conta   [  11% ] 004/020 VUs  0m11.7s/1m50s  0.77 iters/s
+navegacao     [  11% ] 012/050 VUs  0m11.7s/1m50s  2.32 iters/s
+
+running (0m13.0s), 025/100 VUs, 4 complete and 0 interrupted iterations
+compra        [  12% ] 006/030 VUs  0m12.7s/1m50s  1.30 iters/s
+minha_conta   [  12% ] 004/020 VUs  0m12.7s/1m50s  0.86 iters/s
+navegacao     [  12% ] 015/050 VUs  0m12.7s/1m50s  2.57 iters/s
+
+running (0m14.0s), 027/100 VUs, 6 complete and 0 interrupted iterations
+compra        [  12% ] 007/030 VUs  0m13.7s/1m50s  1.38 iters/s
+minha_conta   [  12% ] 005/020 VUs  0m13.7s/1m50s  0.93 iters/s
+navegacao     [  12% ] 015/050 VUs  0m13.7s/1m50s  2.72 iters/s
+
+running (0m15.0s), 030/100 VUs, 8 complete and 0 interrupted iterations
+compra        [  13% ] 008/030 VUs  0m14.7s/1m50s  1.45 iters/s
+minha_conta   [  13% ] 006/020 VUs  0m14.7s/1m50s  1.00 iters/s
+navegacao     [  13% ] 016/050 VUs  0m14.7s/1m50s  2.93 iters/s
+
+running (0m16.0s), 034/100 VUs, 10 complete and 0 interrupted iterations
+compra        [  14% ] 009/030 VUs  0m15.7s/1m50s  1.58 iters/s
+minha_conta   [  14% ] 007/020 VUs  0m15.7s/1m50s  1.06 iters/s
+navegacao     [  14% ] 018/050 VUs  0m15.7s/1m50s  3.13 iters/s
+
+running (0m17.0s), 034/100 VUs, 17 complete and 0 interrupted iterations
+compra        [  15% ] 010/030 VUs  0m16.7s/1m50s  1.70 iters/s
+minha_conta   [  15% ] 005/020 VUs  0m16.7s/1m50s  1.13 iters/s
+navegacao     [  15% ] 019/050 VUs  0m16.7s/1m50s  3.38 iters/s
+
+running (0m18.0s), 036/100 VUs, 20 complete and 0 interrupted iterations
+compra        [  16% ] 010/030 VUs  0m17.7s/1m50s  1.76 iters/s
+minha_conta   [  16% ] 005/020 VUs  0m17.7s/1m50s  1.18 iters/s
+navegacao     [  16% ] 021/050 VUs  0m17.7s/1m50s  3.55 iters/s
+
+running (0m19.0s), 040/100 VUs, 23 complete and 0 interrupted iterations
+compra        [  17% ] 010/030 VUs  0m18.7s/1m50s  1.87 iters/s
+minha_conta   [  17% ] 005/020 VUs  0m18.7s/1m50s  1.24 iters/s
+navegacao     [  17% ] 025/050 VUs  0m18.7s/1m50s  3.77 iters/s
+
+running (0m20.0s), 042/100 VUs, 27 complete and 0 interrupted iterations
+compra        [  18% ] 012/030 VUs  0m19.7s/1m50s  1.97 iters/s
+minha_conta   [  18% ] 005/020 VUs  0m19.7s/1m50s  1.29 iters/s
+navegacao     [  18% ] 025/050 VUs  0m19.7s/1m50s  3.92 iters/s
+
+running (0m21.0s), 047/100 VUs, 30 complete and 0 interrupted iterations
+compra        [  19% ] 013/030 VUs  0m20.7s/1m50s  2.07 iters/s
+minha_conta   [  19% ] 007/020 VUs  0m20.7s/1m50s  1.39 iters/s
+navegacao     [  19% ] 028/050 VUs  0m20.7s/1m50s  4.17 iters/s
+
+running (0m22.0s), 047/100 VUs, 38 complete and 0 interrupted iterations
+compra        [  20% ] 011/030 VUs  0m21.7s/1m50s  2.17 iters/s
+minha_conta   [  20% ] 007/020 VUs  0m21.7s/1m50s  1.44 iters/s
+navegacao     [  20% ] 029/050 VUs  0m21.7s/1m50s  4.36 iters/s
+
+running (0m23.0s), 053/100 VUs, 40 complete and 0 interrupted iterations
+compra        [  21% ] 013/030 VUs  0m22.7s/1m50s  2.26 iters/s
+minha_conta   [  21% ] 008/020 VUs  0m22.7s/1m50s  1.53 iters/s
+navegacao     [  21% ] 032/050 VUs  0m22.7s/1m50s  4.54 iters/s
+
+running (0m24.0s), 059/100 VUs, 43 complete and 0 interrupted iterations
+compra        [  22% ] 014/030 VUs  0m23.7s/1m50s  2.39 iters/s
+minha_conta   [  22% ] 008/020 VUs  0m23.7s/1m50s  1.57 iters/s
+navegacao     [  22% ] 037/050 VUs  0m23.7s/1m50s  4.75 iters/s
+
+running (0m25.0s), 062/100 VUs, 49 complete and 0 interrupted iterations
+compra        [  22% ] 015/030 VUs  0m24.7s/1m50s  2.47 iters/s
+minha_conta   [  22% ] 010/020 VUs  0m24.7s/1m50s  1.65 iters/s
+navegacao     [  22% ] 037/050 VUs  0m24.7s/1m50s  4.96 iters/s
+
+running (0m26.0s), 064/100 VUs, 57 complete and 0 interrupted iterations
+compra        [  23% ] 017/030 VUs  0m25.7s/1m50s  2.59 iters/s
+minha_conta   [  23% ] 011/020 VUs  0m25.7s/1m50s  1.73 iters/s
+navegacao     [  23% ] 036/050 VUs  0m25.7s/1m50s  5.16 iters/s
+
+running (0m27.0s), 061/100 VUs, 68 complete and 0 interrupted iterations
+compra        [  24% ] 014/030 VUs  0m26.7s/1m50s  2.66 iters/s
+minha_conta   [  24% ] 010/020 VUs  0m26.7s/1m50s  1.77 iters/s
+navegacao     [  24% ] 037/050 VUs  0m26.7s/1m50s  5.35 iters/s
+
+running (0m28.0s), 061/100 VUs, 78 complete and 0 interrupted iterations
+compra        [  25% ] 014/030 VUs  0m27.7s/1m50s  2.77 iters/s
+minha_conta   [  25% ] 010/020 VUs  0m27.7s/1m50s  1.84 iters/s
+navegacao     [  25% ] 037/050 VUs  0m27.7s/1m50s  5.53 iters/s
+
+running (0m29.0s), 069/100 VUs, 81 complete and 0 interrupted iterations
+compra        [  26% ] 017/030 VUs  0m28.7s/1m50s  2.88 iters/s
+minha_conta   [  26% ] 010/020 VUs  0m28.7s/1m50s  1.91 iters/s
+navegacao     [  26% ] 042/050 VUs  0m28.7s/1m50s  5.74 iters/s
+
+running (0m30.0s), 070/100 VUs, 91 complete and 0 interrupted iterations
+compra        [  27% ] 016/030 VUs  0m29.7s/1m50s  2.98 iters/s
+minha_conta   [  27% ] 011/020 VUs  0m29.7s/1m50s  1.98 iters/s
+navegacao     [  27% ] 043/050 VUs  0m29.7s/1m50s  5.95 iters/s
+
+running (0m31.0s), 074/100 VUs, 98 complete and 0 interrupted iterations
+compra        [  28% ] 017/030 VUs  0m30.7s/1m50s  3.00 iters/s
+minha_conta   [  28% ] 012/020 VUs  0m30.7s/1m50s  2.00 iters/s
+navegacao     [  28% ] 045/050 VUs  0m30.7s/1m50s  6.00 iters/s
+
+running (0m32.0s), 072/100 VUs, 111 complete and 0 interrupted iterations
+compra        [  29% ] 017/030 VUs  0m31.7s/1m50s  3.00 iters/s
+minha_conta   [  29% ] 011/020 VUs  0m31.7s/1m50s  2.00 iters/s
+navegacao     [  29% ] 044/050 VUs  0m31.7s/1m50s  6.00 iters/s
+
+running (0m33.0s), 071/100 VUs, 123 complete and 0 interrupted iterations
+compra        [  30% ] 017/030 VUs  0m32.7s/1m50s  3.00 iters/s
+minha_conta   [  30% ] 011/020 VUs  0m32.7s/1m50s  2.00 iters/s
+navegacao     [  30% ] 043/050 VUs  0m32.7s/1m50s  6.00 iters/s
+
+running (0m34.0s), 073/100 VUs, 132 complete and 0 interrupted iterations
+compra        [  31% ] 018/030 VUs  0m33.7s/1m50s  3.00 iters/s
+minha_conta   [  31% ] 011/020 VUs  0m33.7s/1m50s  2.00 iters/s
+navegacao     [  31% ] 044/050 VUs  0m33.7s/1m50s  6.00 iters/s
+
+running (0m35.0s), 076/100 VUs, 140 complete and 0 interrupted iterations
+compra        [  32% ] 019/030 VUs  0m34.7s/1m50s  3.00 iters/s
+minha_conta   [  32% ] 010/020 VUs  0m34.7s/1m50s  2.00 iters/s
+navegacao     [  32% ] 047/050 VUs  0m34.7s/1m50s  6.00 iters/s
+
+running (0m36.0s), 080/100 VUs, 147 complete and 0 interrupted iterations
+compra        [  32% ] 018/030 VUs  0m35.7s/1m50s  3.00 iters/s
+minha_conta   [  32% ] 012/020 VUs  0m35.7s/1m50s  2.00 iters/s
+navegacao     [  32% ] 050/050 VUs  0m35.7s/1m50s  6.00 iters/s
+
+running (0m37.0s), 080/101 VUs, 157 complete and 0 interrupted iterations
+compra        [  33% ] 019/030 VUs  0m36.7s/1m50s  3.00 iters/s
+minha_conta   [  33% ] 012/020 VUs  0m36.7s/1m50s  2.00 iters/s
+navegacao     [  33% ] 049/051 VUs  0m36.7s/1m50s  6.00 iters/s
+
+running (0m38.0s), 082/101 VUs, 166 complete and 0 interrupted iterations
+compra        [  34% ] 020/030 VUs  0m37.7s/1m50s  3.00 iters/s
+minha_conta   [  34% ] 012/020 VUs  0m37.7s/1m50s  2.00 iters/s
+navegacao     [  34% ] 050/051 VUs  0m37.7s/1m50s  6.00 iters/s
+
+running (0m39.0s), 081/102 VUs, 177 complete and 0 interrupted iterations
+compra        [  35% ] 020/030 VUs  0m38.7s/1m50s  3.00 iters/s
+minha_conta   [  35% ] 012/020 VUs  0m38.7s/1m50s  2.00 iters/s
+navegacao     [  35% ] 049/052 VUs  0m38.7s/1m50s  6.00 iters/s
+
+running (0m40.0s), 084/102 VUs, 185 complete and 0 interrupted iterations
+compra        [  36% ] 021/030 VUs  0m39.7s/1m50s  3.00 iters/s
+minha_conta   [  36% ] 013/020 VUs  0m39.7s/1m50s  2.00 iters/s
+navegacao     [  36% ] 050/052 VUs  0m39.7s/1m50s  6.00 iters/s
+time="2026-11-30T20:15:39-03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3000/auth/login\": 
+EOF"
+
+running (0m41.0s), 080/102 VUs, 200 complete and 0 interrupted iterations
+compra        [  37% ] 019/030 VUs  0m40.7s/1m50s  3.00 iters/s
+minha_conta   [  37% ] 012/020 VUs  0m40.7s/1m50s  2.00 iters/s
+navegacao     [  37% ] 049/052 VUs  0m40.7s/1m50s  6.00 iters/s
+
+running (0m42.0s), 082/102 VUs, 209 complete and 0 interrupted iterations
+compra        [  38% ] 019/030 VUs  0m41.7s/1m50s  3.00 iters/s
+minha_conta   [  38% ] 012/020 VUs  0m41.7s/1m50s  2.00 iters/s
+navegacao     [  38% ] 051/052 VUs  0m41.7s/1m50s  6.00 iters/s
+
+running (0m43.0s), 080/102 VUs, 222 complete and 0 interrupted iterations
+compra        [  39% ] 018/030 VUs  0m42.7s/1m50s  3.00 iters/s
+minha_conta   [  39% ] 011/020 VUs  0m42.7s/1m50s  2.00 iters/s
+navegacao     [  39% ] 051/052 VUs  0m42.7s/1m50s  6.00 iters/s
+time="2026-11-30T20:15:42-03:00" level=warning msg="Request Failed" error="Post 
+\"http://localhost:3000/auth/register\": EOF"
+
+running (0m44.0s), 076/102 VUs, 237 complete and 0 interrupted iterations
+compra        [  40% ] 019/030 VUs  0m43.7s/1m50s  3.00 iters/s
+minha_conta   [  40% ] 009/020 VUs  0m43.7s/1m50s  2.00 iters/s
+navegacao     [  40% ] 048/052 VUs  0m43.7s/1m50s  6.00 iters/s
+
+running (0m45.0s), 079/102 VUs, 245 complete and 0 interrupted iterations
+compra        [  41% ] 018/030 VUs  0m44.7s/1m50s  3.00 iters/s
+minha_conta   [  41% ] 010/020 VUs  0m44.7s/1m50s  2.00 iters/s
+navegacao     [  41% ] 051/052 VUs  0m44.7s/1m50s  6.00 iters/s
+
+running (0m46.0s), 079/102 VUs, 256 complete and 0 interrupted iterations
+compra        [  42% ] 018/030 VUs  0m45.7s/1m50s  3.00 iters/s
+minha_conta   [  42% ] 012/020 VUs  0m45.7s/1m50s  2.00 iters/s
+navegacao     [  42% ] 049/052 VUs  0m45.7s/1m50s  6.00 iters/s
+
+running (0m47.0s), 081/102 VUs, 265 complete and 0 interrupted iterations
+compra        [  42% ] 019/030 VUs  0m46.7s/1m50s  3.00 iters/s
+minha_conta   [  42% ] 012/020 VUs  0m46.7s/1m50s  2.00 iters/s
+navegacao     [  42% ] 050/052 VUs  0m46.7s/1m50s  6.00 iters/s
+
+running (0m48.0s), 082/102 VUs, 275 complete and 0 interrupted iterations
+compra        [  43% ] 019/030 VUs  0m47.7s/1m50s  3.00 iters/s
+minha_conta   [  43% ] 011/020 VUs  0m47.7s/1m50s  2.00 iters/s
+navegacao     [  43% ] 052/052 VUs  0m47.7s/1m50s  6.00 iters/s
+
+running (0m49.0s), 084/103 VUs, 283 complete and 0 interrupted iterations
+compra        [  44% ] 019/030 VUs  0m48.7s/1m50s  3.00 iters/s
+minha_conta   [  44% ] 013/020 VUs  0m48.7s/1m50s  2.00 iters/s
+navegacao     [  44% ] 052/053 VUs  0m48.7s/1m50s  6.00 iters/s
+
+running (0m50.0s), 084/103 VUs, 294 complete and 0 interrupted iterations
+compra        [  45% ] 021/030 VUs  0m49.7s/1m50s  3.00 iters/s
+minha_conta   [  45% ] 012/020 VUs  0m49.7s/1m50s  2.00 iters/s
+navegacao     [  45% ] 051/053 VUs  0m49.7s/1m50s  6.00 iters/s
+
+running (0m51.0s), 084/103 VUs, 305 complete and 0 interrupted iterations
+compra        [  46% ] 021/030 VUs  0m50.7s/1m50s  3.00 iters/s
+minha_conta   [  46% ] 011/020 VUs  0m50.7s/1m50s  2.00 iters/s
+navegacao     [  46% ] 052/053 VUs  0m50.7s/1m50s  6.00 iters/s
+
+running (0m52.0s), 081/104 VUs, 318 complete and 0 interrupted iterations
+compra        [  47% ] 020/030 VUs  0m51.7s/1m50s  3.00 iters/s
+minha_conta   [  47% ] 011/020 VUs  0m51.7s/1m50s  2.00 iters/s
+navegacao     [  47% ] 050/054 VUs  0m51.7s/1m50s  6.00 iters/s
+
+running (0m53.0s), 082/104 VUs, 328 complete and 0 interrupted iterations
+compra        [  48% ] 018/030 VUs  0m52.7s/1m50s  3.00 iters/s
+minha_conta   [  48% ] 012/020 VUs  0m52.7s/1m50s  2.00 iters/s
+navegacao     [  48% ] 052/054 VUs  0m52.7s/1m50s  6.00 iters/s
+
+running (0m54.0s), 083/106 VUs, 336 complete and 0 interrupted iterations
+compra        [  49% ] 017/030 VUs  0m53.7s/1m50s  3.00 iters/s
+minha_conta   [  49% ] 011/020 VUs  0m53.7s/1m50s  2.00 iters/s
+navegacao     [  49% ] 055/056 VUs  0m53.7s/1m50s  6.00 iters/s
+
+running (0m55.0s), 084/106 VUs, 346 complete and 0 interrupted iterations
+compra        [  50% ] 018/030 VUs  0m54.7s/1m50s  3.00 iters/s
+minha_conta   [  50% ] 011/020 VUs  0m54.7s/1m50s  2.00 iters/s
+navegacao     [  50% ] 055/056 VUs  0m54.7s/1m50s  6.00 iters/s
+time="2026-11-30T20:15:54-03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3000/auth/login\": 
+EOF"
+
+running (0m56.0s), 080/106 VUs, 361 complete and 0 interrupted iterations
+compra        [  51% ] 018/030 VUs  0m55.7s/1m50s  3.00 iters/s
+minha_conta   [  51% ] 011/020 VUs  0m55.7s/1m50s  2.00 iters/s
+navegacao     [  51% ] 051/056 VUs  0m55.7s/1m50s  6.00 iters/s
+
+running (0m57.0s), 079/106 VUs, 373 complete and 0 interrupted iterations
+compra        [  52% ] 017/030 VUs  0m56.7s/1m50s  3.00 iters/s
+minha_conta   [  52% ] 011/020 VUs  0m56.7s/1m50s  2.00 iters/s
+navegacao     [  52% ] 051/056 VUs  0m56.7s/1m50s  6.00 iters/s
+
+running (0m58.0s), 077/106 VUs, 386 complete and 0 interrupted iterations
+compra        [  52% ] 019/030 VUs  0m57.7s/1m50s  3.00 iters/s
+minha_conta   [  52% ] 010/020 VUs  0m57.7s/1m50s  2.00 iters/s
+navegacao     [  52% ] 048/056 VUs  0m57.7s/1m50s  6.00 iters/s
+
+running (0m59.0s), 081/106 VUs, 393 complete and 0 interrupted iterations
+compra        [  53% ] 019/030 VUs  0m58.7s/1m50s  3.00 iters/s
+minha_conta   [  53% ] 012/020 VUs  0m58.7s/1m50s  2.00 iters/s
+navegacao     [  53% ] 050/056 VUs  0m58.7s/1m50s  6.00 iters/s
+
+running (1m00.0s), 085/106 VUs, 400 complete and 0 interrupted iterations
+compra        [  54% ] 020/030 VUs  0m59.7s/1m50s  3.00 iters/s
+minha_conta   [  54% ] 013/020 VUs  0m59.7s/1m50s  2.00 iters/s
+navegacao     [  54% ] 052/056 VUs  0m59.7s/1m50s  6.00 iters/s
+
+running (1m01.0s), 085/106 VUs, 411 complete and 0 interrupted iterations
+compra        [  55% ] 020/030 VUs  1m00.7s/1m50s  3.00 iters/s
+minha_conta   [  55% ] 013/020 VUs  1m00.7s/1m50s  2.00 iters/s
+navegacao     [  55% ] 052/056 VUs  1m00.7s/1m50s  6.00 iters/s
+
+running (1m02.0s), 088/106 VUs, 419 complete and 0 interrupted iterations
+compra        [  56% ] 021/030 VUs  1m01.7s/1m50s  3.00 iters/s
+minha_conta   [  56% ] 013/020 VUs  1m01.7s/1m50s  2.00 iters/s
+navegacao     [  56% ] 054/056 VUs  1m01.7s/1m50s  6.00 iters/s
+
+running (1m03.0s), 083/106 VUs, 435 complete and 0 interrupted iterations
+compra        [  57% ] 022/030 VUs  1m02.7s/1m50s  3.00 iters/s
+minha_conta   [  57% ] 010/020 VUs  1m02.7s/1m50s  2.00 iters/s
+navegacao     [  57% ] 051/056 VUs  1m02.7s/1m50s  6.00 iters/s
+
+running (1m04.0s), 084/106 VUs, 445 complete and 0 interrupted iterations
+compra        [  58% ] 022/030 VUs  1m03.7s/1m50s  3.00 iters/s
+minha_conta   [  58% ] 012/020 VUs  1m03.7s/1m50s  2.00 iters/s
+navegacao     [  58% ] 050/056 VUs  1m03.7s/1m50s  6.00 iters/s
+
+running (1m05.0s), 084/106 VUs, 456 complete and 0 interrupted iterations
+compra        [  59% ] 019/030 VUs  1m04.7s/1m50s  3.00 iters/s
+minha_conta   [  59% ] 013/020 VUs  1m04.7s/1m50s  2.00 iters/s
+navegacao     [  59% ] 052/056 VUs  1m04.7s/1m50s  6.00 iters/s
+
+running (1m06.0s), 084/106 VUs, 467 complete and 0 interrupted iterations
+compra        [  60% ] 019/030 VUs  1m05.7s/1m50s  3.00 iters/s
+minha_conta   [  60% ] 012/020 VUs  1m05.7s/1m50s  2.00 iters/s
+navegacao     [  60% ] 053/056 VUs  1m05.7s/1m50s  6.00 iters/s
+
+running (1m07.0s), 084/106 VUs, 478 complete and 0 interrupted iterations
+compra        [  61% ] 019/030 VUs  1m06.7s/1m50s  3.00 iters/s
+minha_conta   [  61% ] 011/020 VUs  1m06.7s/1m50s  2.00 iters/s
+navegacao     [  61% ] 054/056 VUs  1m06.7s/1m50s  6.00 iters/s
+
+running (1m08.0s), 085/106 VUs, 488 complete and 0 interrupted iterations
+compra        [  62% ] 020/030 VUs  1m07.7s/1m50s  3.00 iters/s
+minha_conta   [  62% ] 012/020 VUs  1m07.7s/1m50s  2.00 iters/s
+navegacao     [  62% ] 053/056 VUs  1m07.7s/1m50s  6.00 iters/s
+
+running (1m09.0s), 086/106 VUs, 498 complete and 0 interrupted iterations
+compra        [  62% ] 018/030 VUs  1m08.7s/1m50s  3.00 iters/s
+minha_conta   [  62% ] 014/020 VUs  1m08.7s/1m50s  2.00 iters/s
+navegacao     [  62% ] 054/056 VUs  1m08.7s/1m50s  6.00 iters/s
+
+running (1m10.0s), 086/106 VUs, 509 complete and 0 interrupted iterations
+compra        [  63% ] 019/030 VUs  1m09.7s/1m50s  3.00 iters/s
+minha_conta   [  63% ] 013/020 VUs  1m09.7s/1m50s  2.00 iters/s
+navegacao     [  63% ] 054/056 VUs  1m09.7s/1m50s  6.00 iters/s
+
+running (1m11.0s), 090/108 VUs, 514 complete and 0 interrupted iterations
+compra        [  64% ] 022/030 VUs  1m10.7s/1m50s  3.00 iters/s
+minha_conta   [  64% ] 011/020 VUs  1m10.7s/1m50s  2.00 iters/s
+navegacao     [  64% ] 057/058 VUs  1m10.7s/1m50s  6.00 iters/s
+
+running (1m12.0s), 088/108 VUs, 527 complete and 0 interrupted iterations
+compra        [  65% ] 020/030 VUs  1m11.7s/1m50s  3.00 iters/s
+minha_conta   [  65% ] 012/020 VUs  1m11.7s/1m50s  2.00 iters/s
+navegacao     [  65% ] 056/058 VUs  1m11.7s/1m50s  6.00 iters/s
+
+running (1m13.0s), 086/108 VUs, 540 complete and 0 interrupted iterations
+compra        [  66% ] 021/030 VUs  1m12.7s/1m50s  3.00 iters/s
+minha_conta   [  66% ] 012/020 VUs  1m12.7s/1m50s  2.00 iters/s
+navegacao     [  66% ] 053/058 VUs  1m12.7s/1m50s  6.00 iters/s
+
+running (1m14.0s), 084/108 VUs, 553 complete and 0 interrupted iterations
+compra        [  67% ] 018/030 VUs  1m13.7s/1m50s  3.00 iters/s
+minha_conta   [  67% ] 012/020 VUs  1m13.7s/1m50s  2.00 iters/s
+navegacao     [  67% ] 054/058 VUs  1m13.7s/1m50s  6.00 iters/s
+
+running (1m15.0s), 083/108 VUs, 565 complete and 0 interrupted iterations
+compra        [  68% ] 017/030 VUs  1m14.7s/1m50s  3.00 iters/s
+minha_conta   [  68% ] 012/020 VUs  1m14.7s/1m50s  2.00 iters/s
+navegacao     [  68% ] 054/058 VUs  1m14.7s/1m50s  6.00 iters/s
+
+running (1m16.0s), 086/108 VUs, 573 complete and 0 interrupted iterations
+compra        [  69% ] 018/030 VUs  1m15.7s/1m50s  3.00 iters/s
+minha_conta   [  69% ] 013/020 VUs  1m15.7s/1m50s  2.00 iters/s
+navegacao     [  69% ] 055/058 VUs  1m15.7s/1m50s  6.00 iters/s
+
+running (1m17.0s), 086/108 VUs, 584 complete and 0 interrupted iterations
+compra        [  70% ] 017/030 VUs  1m16.7s/1m50s  3.00 iters/s
+minha_conta   [  70% ] 011/020 VUs  1m16.7s/1m50s  2.00 iters/s
+navegacao     [  70% ] 058/058 VUs  1m16.7s/1m50s  6.00 iters/s
+
+running (1m18.0s), 078/109 VUs, 602 complete and 0 interrupted iterations
+compra        [  71% ] 018/030 VUs  1m17.7s/1m50s  3.00 iters/s
+minha_conta   [  71% ] 012/020 VUs  1m17.7s/1m50s  2.00 iters/s
+navegacao     [  71% ] 048/059 VUs  1m17.7s/1m50s  6.00 iters/s
+
+running (1m19.0s), 077/109 VUs, 614 complete and 0 interrupted iterations
+compra        [  72% ] 019/030 VUs  1m18.7s/1m50s  3.00 iters/s
+minha_conta   [  72% ] 012/020 VUs  1m18.7s/1m50s  2.00 iters/s
+navegacao     [  72% ] 046/059 VUs  1m18.7s/1m50s  6.00 iters/s
+
+running (1m20.0s), 082/109 VUs, 620 complete and 0 interrupted iterations
+compra        [  72% ] 020/030 VUs  1m19.7s/1m50s  3.00 iters/s
+minha_conta   [  72% ] 011/020 VUs  1m19.7s/1m50s  2.00 iters/s
+navegacao     [  72% ] 051/059 VUs  1m19.7s/1m50s  6.00 iters/s
+time="2026-11-30T20:16:20-03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3000/auth/login\": 
+EOF"
+
+running (1m21.0s), 085/109 VUs, 628 complete and 0 interrupted iterations
+compra        [  73% ] 018/030 VUs  1m20.7s/1m50s  3.00 iters/s
+minha_conta   [  73% ] 013/020 VUs  1m20.7s/1m50s  2.00 iters/s
+navegacao     [  73% ] 054/059 VUs  1m20.7s/1m50s  6.00 iters/s
+
+running (1m22.0s), 085/109 VUs, 639 complete and 0 interrupted iterations
+compra        [  74% ] 018/030 VUs  1m21.7s/1m50s  3.00 iters/s
+minha_conta   [  74% ] 013/020 VUs  1m21.7s/1m50s  2.00 iters/s
+navegacao     [  74% ] 054/059 VUs  1m21.7s/1m50s  6.00 iters/s
+
+running (1m23.0s), 084/109 VUs, 651 complete and 0 interrupted iterations
+compra        [  75% ] 019/030 VUs  1m22.7s/1m50s  3.00 iters/s
+minha_conta   [  75% ] 013/020 VUs  1m22.7s/1m50s  2.00 iters/s
+navegacao     [  75% ] 052/059 VUs  1m22.7s/1m50s  6.00 iters/s
+time="2026-11-30T20:16:22-03:00" level=warning msg="Request Failed" error="Post 
+\"http://localhost:3000/auth/register\": EOF"
+
+running (1m24.0s), 078/109 VUs, 668 complete and 0 interrupted iterations
+compra        [  76% ] 019/030 VUs  1m23.7s/1m50s  3.00 iters/s
+minha_conta   [  76% ] 011/020 VUs  1m23.7s/1m50s  2.00 iters/s
+navegacao     [  76% ] 048/059 VUs  1m23.7s/1m50s  6.00 iters/s
+
+running (1m25.0s), 077/109 VUs, 680 complete and 0 interrupted iterations
+compra        [  77% ] 019/030 VUs  1m24.7s/1m50s  3.00 iters/s
+minha_conta   [  77% ] 009/020 VUs  1m24.7s/1m50s  2.00 iters/s
+navegacao     [  77% ] 049/059 VUs  1m24.7s/1m50s  6.00 iters/s
+
+running (1m26.0s), 079/109 VUs, 689 complete and 0 interrupted iterations
+compra        [  78% ] 016/030 VUs  1m25.7s/1m50s  3.00 iters/s
+minha_conta   [  78% ] 011/020 VUs  1m25.7s/1m50s  2.00 iters/s
+navegacao     [  78% ] 052/059 VUs  1m25.7s/1m50s  6.00 iters/s
+
+running (1m27.0s), 079/109 VUs, 700 complete and 0 interrupted iterations
+compra        [  79% ] 016/030 VUs  1m26.7s/1m50s  3.00 iters/s
+minha_conta   [  79% ] 010/020 VUs  1m26.7s/1m50s  2.00 iters/s
+navegacao     [  79% ] 053/059 VUs  1m26.7s/1m50s  6.00 iters/s
+
+running (1m28.0s), 082/109 VUs, 708 complete and 0 interrupted iterations
+compra        [  80% ] 016/030 VUs  1m27.7s/1m50s  3.00 iters/s
+minha_conta   [  80% ] 012/020 VUs  1m27.7s/1m50s  2.00 iters/s
+navegacao     [  80% ] 054/059 VUs  1m27.7s/1m50s  6.00 iters/s
+
+running (1m29.0s), 079/109 VUs, 722 complete and 0 interrupted iterations
+compra        [  81% ] 017/030 VUs  1m28.7s/1m50s  3.00 iters/s
+minha_conta   [  81% ] 012/020 VUs  1m28.7s/1m50s  2.00 iters/s
+navegacao     [  81% ] 050/059 VUs  1m28.7s/1m50s  6.00 iters/s
+
+running (1m30.0s), 085/109 VUs, 727 complete and 0 interrupted iterations
+compra        [  82% ] 018/030 VUs  1m29.7s/1m50s  3.00 iters/s
+minha_conta   [  82% ] 014/020 VUs  1m29.7s/1m50s  2.00 iters/s
+navegacao     [  82% ] 053/059 VUs  1m29.7s/1m50s  6.00 iters/s
+
+running (1m31.0s), 086/109 VUs, 737 complete and 0 interrupted iterations
+compra        [  82% ] 020/030 VUs  1m30.7s/1m50s  2.87 iters/s
+minha_conta   [  82% ] 013/020 VUs  1m30.7s/1m50s  1.92 iters/s
+navegacao     [  82% ] 053/059 VUs  1m30.7s/1m50s  5.77 iters/s
+
+running (1m32.0s), 088/109 VUs, 744 complete and 0 interrupted iterations
+compra        [  83% ] 021/030 VUs  1m31.7s/1m50s  2.77 iters/s
+minha_conta   [  83% ] 011/020 VUs  1m31.7s/1m50s  1.82 iters/s
+navegacao     [  83% ] 056/059 VUs  1m31.7s/1m50s  5.50 iters/s
+
+running (1m33.0s), 086/109 VUs, 757 complete and 0 interrupted iterations
+compra        [  84% ] 020/030 VUs  1m32.7s/1m50s  2.60 iters/s
+minha_conta   [  84% ] 011/020 VUs  1m32.7s/1m50s  1.70 iters/s
+navegacao     [  84% ] 055/059 VUs  1m32.7s/1m50s  5.17 iters/s
+
+running (1m34.0s), 080/109 VUs, 772 complete and 0 interrupted iterations
+compra        [  85% ] 018/030 VUs  1m33.7s/1m50s  2.42 iters/s
+minha_conta   [  85% ] 012/020 VUs  1m33.7s/1m50s  1.64 iters/s
+navegacao     [  85% ] 050/059 VUs  1m33.7s/1m50s  4.87 iters/s
+
+running (1m35.0s), 081/109 VUs, 780 complete and 0 interrupted iterations
+compra        [  86% ] 018/030 VUs  1m34.7s/1m50s  2.29 iters/s
+minha_conta   [  86% ] 010/020 VUs  1m34.7s/1m50s  1.52 iters/s
+navegacao     [  86% ] 053/059 VUs  1m34.7s/1m50s  4.55 iters/s
+
+running (1m36.0s), 076/109 VUs, 792 complete and 0 interrupted iterations
+compra        [  87% ] 017/030 VUs  1m35.7s/1m50s  2.16 iters/s
+minha_conta   [  87% ] 010/020 VUs  1m35.7s/1m50s  1.45 iters/s
+navegacao     [  87% ] 049/059 VUs  1m35.7s/1m50s  4.28 iters/s
+
+running (1m37.0s), 073/109 VUs, 803 complete and 0 interrupted iterations
+compra        [  88% ] 017/030 VUs  1m36.7s/1m50s  2.01 iters/s
+minha_conta   [  88% ] 009/020 VUs  1m36.7s/1m50s  1.30 iters/s
+navegacao     [  88% ] 047/059 VUs  1m36.7s/1m50s  3.99 iters/s
+
+running (1m38.0s), 070/109 VUs, 813 complete and 0 interrupted iterations
+compra        [  89% ] 016/030 VUs  1m37.7s/1m50s  1.86 iters/s
+minha_conta   [  89% ] 009/020 VUs  1m37.7s/1m50s  1.22 iters/s
+navegacao     [  89% ] 045/059 VUs  1m37.7s/1m50s  3.67 iters/s
+
+running (1m39.0s), 066/109 VUs, 823 complete and 0 interrupted iterations
+compra        [  90% ] 015/030 VUs  1m38.7s/1m50s  1.69 iters/s
+minha_conta   [  90% ] 009/020 VUs  1m38.7s/1m50s  1.14 iters/s
+navegacao     [  90% ] 042/059 VUs  1m38.7s/1m50s  3.42 iters/s
+
+running (1m40.0s), 059/109 VUs, 837 complete and 0 interrupted iterations
+compra        [  91% ] 013/030 VUs  1m39.7s/1m50s  1.50 iters/s
+minha_conta   [  91% ] 008/020 VUs  1m39.7s/1m50s  1.05 iters/s
+navegacao     [  91% ] 038/059 VUs  1m39.7s/1m50s  3.05 iters/s
+
+running (1m41.0s), 056/109 VUs, 845 complete and 0 interrupted iterations
+compra        [  92% ] 013/030 VUs  1m40.7s/1m50s  1.40 iters/s
+minha_conta   [  92% ] 008/020 VUs  1m40.7s/1m50s  0.95 iters/s
+navegacao     [  92% ] 035/059 VUs  1m40.7s/1m50s  2.74 iters/s
+
+running (1m42.0s), 048/109 VUs, 857 complete and 0 interrupted iterations
+compra        [  92% ] 009/030 VUs  1m41.7s/1m50s  1.28 iters/s
+minha_conta   [  92% ] 007/020 VUs  1m41.7s/1m50s  0.83 iters/s
+navegacao     [  92% ] 032/059 VUs  1m41.7s/1m50s  2.51 iters/s
+
+running (1m43.0s), 048/109 VUs, 863 complete and 0 interrupted iterations
+compra        [  93% ] 009/030 VUs  1m42.7s/1m50s  1.02 iters/s
+minha_conta   [  93% ] 007/020 VUs  1m42.7s/1m50s  0.70 iters/s
+navegacao     [  93% ] 032/059 VUs  1m42.7s/1m50s  2.12 iters/s
+
+running (1m44.0s), 043/109 VUs, 872 complete and 0 interrupted iterations
+compra        [  94% ] 009/030 VUs  1m43.7s/1m50s  0.86 iters/s
+minha_conta   [  94% ] 006/020 VUs  1m43.7s/1m50s  0.54 iters/s
+navegacao     [  94% ] 028/059 VUs  1m43.7s/1m50s  1.81 iters/s
+
+running (1m45.0s), 037/109 VUs, 879 complete and 0 interrupted iterations
+compra        [  95% ] 008/030 VUs  1m44.7s/1m50s  0.86 iters/s
+minha_conta   [  95% ] 005/020 VUs  1m44.7s/1m50s  0.54 iters/s
+navegacao     [  95% ] 024/059 VUs  1m44.7s/1m50s  1.64 iters/s
+
+running (1m46.0s), 033/109 VUs, 887 complete and 0 interrupted iterations
+compra        [  96% ] 007/030 VUs  1m45.7s/1m50s  0.66 iters/s
+minha_conta   [  96% ] 005/020 VUs  1m45.7s/1m50s  0.22 iters/s
+navegacao     [  96% ] 021/059 VUs  1m45.7s/1m50s  1.22 iters/s
+
+running (1m47.0s), 029/109 VUs, 893 complete and 0 interrupted iterations
+compra        [  97% ] 008/030 VUs  1m46.7s/1m50s  0.27 iters/s
+minha_conta   [  97% ] 003/020 VUs  1m46.7s/1m50s  0.22 iters/s
+navegacao     [  97% ] 018/059 VUs  1m46.7s/1m50s  0.94 iters/s
+
+running (1m48.0s), 023/109 VUs, 900 complete and 0 interrupted iterations
+compra        [  98% ] 005/030 VUs  1m47.7s/1m50s  0.27 iters/s
+minha_conta   [  98% ] 002/020 VUs  1m47.7s/1m50s  0.22 iters/s
+navegacao     [  98% ] 016/059 VUs  1m47.7s/1m50s  0.39 iters/s
+
+running (1m49.0s), 019/109 VUs, 904 complete and 0 interrupted iterations
+compra        [  99% ] 003/030 VUs  1m48.7s/1m50s  0.27 iters/s
+minha_conta   [  99% ] 002/020 VUs  1m48.7s/1m50s  0.22 iters/s
+navegacao     [  99% ] 014/059 VUs  1m48.7s/1m50s  0.39 iters/s
+
+running (1m50.0s), 014/109 VUs, 909 complete and 0 interrupted iterations
+compra        [ 100% ] 002/030 VUs  1m49.7s/1m50s  0.27 iters/s
+minha_conta   [ 100% ] 001/020 VUs  1m49.7s/1m50s  0.22 iters/s
+navegacao     [ 100% ] 011/059 VUs  1m49.7s/1m50s  0.39 iters/s
+
+running (1m51.0s), 011/109 VUs, 912 complete and 0 interrupted iterations
+compra      ↓ [ 100% ] 002/030 VUs  1m50s  0.27 iters/s
+minha_conta ✓ [ 100% ] 000/020 VUs  1m50s  0.22 iters/s
+navegacao   ↓ [ 100% ] 010/059 VUs  1m50s  0.39 iters/s
+
+running (1m52.0s), 007/109 VUs, 916 complete and 0 interrupted iterations
+compra      ↓ [ 100% ] 002/030 VUs  1m50s  0.27 iters/s
+minha_conta ✓ [ 100% ] 000/020 VUs  1m50s  0.22 iters/s
+navegacao   ↓ [ 100% ] 010/059 VUs  1m50s  0.39 iters/s
+
+running (1m53.0s), 006/109 VUs, 917 complete and 0 interrupted iterations
+compra      ↓ [ 100% ] 002/030 VUs  1m50s  0.27 iters/s
+minha_conta ✓ [ 100% ] 000/020 VUs  1m50s  0.22 iters/s
+navegacao   ↓ [ 100% ] 010/059 VUs  1m50s  0.39 iters/s
+
+running (1m54.0s), 004/109 VUs, 919 complete and 0 interrupted iterations
+compra      ↓ [ 100% ] 002/030 VUs  1m50s  0.27 iters/s
+minha_conta ✓ [ 100% ] 000/020 VUs  1m50s  0.22 iters/s
+navegacao   ↓ [ 100% ] 010/059 VUs  1m50s  0.39 iters/s
+
+running (1m55.0s), 003/109 VUs, 920 complete and 0 interrupted iterations
+compra      ↓ [ 100% ] 002/030 VUs  1m50s  0.27 iters/s
+minha_conta ✓ [ 100% ] 000/020 VUs  1m50s  0.22 iters/s
+navegacao   ↓ [ 100% ] 010/059 VUs  1m50s  0.39 iters/s
+
+running (1m56.0s), 003/109 VUs, 920 complete and 0 interrupted iterations
+compra      ↓ [ 100% ] 002/030 VUs  1m50s  0.27 iters/s
+minha_conta ✓ [ 100% ] 000/020 VUs  1m50s  0.22 iters/s
+navegacao   ↓ [ 100% ] 010/059 VUs  1m50s  0.39 iters/s
+
+
+  █ THRESHOLDS 
+
+    business_errors
+    ✓ 'count<10' count=0
+
+    checkout_duration
+    ✓ 'p(95)<800' p(95)=85ms
+
+    checkout_success_rate
+    ✗ 'rate>0.95' rate=8.33%
+
+    checks
+    ✗ 'rate>0.95' rate=94.48%
+
+    http_req_duration
+    ✓ 'p(95)<400' p(95)=216.38ms
+
+      {name:GET /cart}
+      ✓ 'p(95)<400' p(95)=4.79ms
+
+      {name:GET /categories}
+      ✓ 'p(95)<400' p(95)=4.29ms
+
+      {name:GET /orders}
+      ✓ 'p(95)<400' p(95)=70ms
+
+      {name:GET /orders/:id}
+      ✓ 'p(95)<400' p(95)=6.6ms
+
+      {name:GET /products}
+      ✗ 'p(95)<400' p(95)=814ms
+
+      {name:GET /products/:id}
+      ✓ 'p(95)<400' p(95)=7.58ms
+
+      {name:GET /products/:id/stock}
+      ✓ 'p(95)<400' p(95)=4.48ms
+
+      {name:GET /search/products}
+      ✗ 'p(95)<400' p(95)=2.01s
+
+      {name:GET /users/me}
+      ✓ 'p(95)<400' p(95)=13.88ms
+
+      {name:POST /auth/login}
+      ✓ 'p(95)<400' p(95)=23.49ms
+
+      {name:POST /auth/register}
+      ✓ 'p(95)<400' p(95)=30.55ms
+
+      {name:POST /cart/items}
+      ✓ 'p(95)<400' p(95)=13.09ms
+
+      {name:POST /orders}
+      ✓ 'p(95)<400' p(95)=68.21ms
+
+    http_req_failed
+    ✗ 'rate<0.01' rate=5.69%
+
+      {name:GET /cart}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {name:GET /categories}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {name:GET /orders}
+      ✗ 'rate<0.01' rate=15.50%
+
+      {name:GET /orders/:id}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {name:GET /products}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {name:GET /products/:id}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {name:GET /products/:id/stock}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {name:GET /search/products}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {name:GET /users/me}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {name:POST /auth/login}
+      ✗ 'rate<0.01' rate=1.17%
+
+      {name:POST /auth/register}
+      ✓ 'rate<0.01' rate=0.78%
+
+      {name:POST /cart/items}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {name:POST /orders}
+      ✗ 'rate<0.01' rate=91.66%
+
+    login_duration
+    ✓ 'p(95)<400' p(95)=23.49ms
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 9192   78.982094/s
+    checks_succeeded...: 94.48% 8685 out of 9192
+    checks_failed......: 5.51%  507 out of 9192
+
+    ✗ login: status 200
+      ↳  98% — ✓ 419 / ✗ 5
+    ✗ login: retorna token
+      ↳  98% — ✓ 419 / ✗ 5
+    ✓ users/me: status 200
+    ✓ users/me: retorna e-mail
+    ✓ setup: produtos carregados
+    ✓ categories: status 200
+    ✓ categories: lista não vazia
+    ✗ register: status 201
+      ↳  99% — ✓ 252 / ✗ 2
+    ✗ register: retorna id do usuário
+      ↳  99% — ✓ 252 / ✗ 2
+    ✗ register: e-mail igual ao enviado
+      ↳  99% — ✓ 252 / ✗ 2
+    ✓ products: status 200
+    ✓ products: resposta paginada
+    ✓ cart add: status 201
+    ✓ cart add: item no carrinho
+    ✓ search: status 200
+    ✓ search: possui campo total
+    ✓ cart: status 200
+    ✗ order create: status 201
+      ↳  8% — ✓ 21 / ✗ 231
+    ✗ order create: status PENDING
+      ↳  8% — ✓ 21 / ✗ 231
+    ✗ orders: status 200
+      ↳  84% — ✓ 158 / ✗ 29
+    ✓ product: status 200
+    ✓ product: id correto
+    ✓ stock: status 200
+    ✓ stock: estoque numérico
+    ✓ order: status 200
+    ✓ order: id correto
+
+    CUSTOM
+    business_errors......................: 0      0/s
+    checkout_duration....................: avg=72.59ms  min=60ms    med=72ms     max=101ms    p(90)=83ms     p(95)=85ms    
+    checkout_success_rate................: 8.33%  21 out of 252
+    login_duration.......................: avg=17.44ms  min=2.46ms  med=20.68ms  max=42.95ms  p(90)=22.46ms  p(95)=23.49ms 
+    orders_created.......................: 21     0.180442/s
+    registered_users.....................: 252    2.165305/s
+
+    HTTP
+    http_req_duration....................: avg=87.38ms  min=1.5ms   med=5.33ms   max=2.02s    p(90)=205.37ms p(95)=216.38ms
+      { expected_response:true }.........: avg=89.12ms  min=1.5ms   med=4.9ms    max=2.02s    p(90)=205.95ms p(95)=217.36ms
+      { name:GET /cart }.................: avg=3.95ms   min=2ms     med=3.21ms   max=19.17ms  p(90)=4.02ms   p(95)=4.79ms  
+      { name:GET /categories }...........: avg=3.8ms    min=2.01ms  med=3.46ms   max=27.6ms   p(90)=4.02ms   p(95)=4.29ms  
+      { name:GET /orders }...............: avg=61.16ms  min=52.55ms med=60.7ms   max=80.28ms  p(90)=67.88ms  p(95)=70ms    
+      { name:GET /orders/:id }...........: avg=4ms      min=2.53ms  med=3.66ms   max=7.5ms    p(90)=4.33ms   p(95)=6.6ms   
+      { name:GET /products }.............: avg=299.53ms min=53.54ms med=210.53ms max=843.39ms p(90)=809.04ms p(95)=814ms   
+      { name:GET /products/:id }.........: avg=3.95ms   min=2ms     med=3.51ms   max=19.27ms  p(90)=4.25ms   p(95)=7.58ms  
+      { name:GET /products/:id/stock }...: avg=3.52ms   min=1.5ms   med=3.12ms   max=18.93ms  p(90)=4.01ms   p(95)=4.48ms  
+      { name:GET /search/products }......: avg=419.48ms min=52.16ms med=62.4ms   max=2.02s    p(90)=2s       p(95)=2.01s   
+      { name:GET /users/me }.............: avg=4.23ms   min=2ms     med=3.5ms    max=19.56ms  p(90)=4.47ms   p(95)=13.88ms 
+      { name:POST /auth/login }..........: avg=17.44ms  min=2.46ms  med=20.68ms  max=42.95ms  p(90)=22.46ms  p(95)=23.49ms 
+      { name:POST /auth/register }.......: avg=22.46ms  min=2.82ms  med=21.68ms  max=43.52ms  p(90)=23.83ms  p(95)=30.55ms 
+      { name:POST /cart/items }..........: avg=5.84ms   min=3.5ms   med=5.08ms   max=20.16ms  p(90)=6.47ms   p(95)=13.09ms 
+      { name:POST /orders }..............: avg=59.8ms   min=52.82ms med=58.28ms  max=78.3ms   p(90)=67ms     p(95)=68.21ms 
+    http_req_failed......................: 5.69%  267 out of 4692
+      { name:GET /cart }.................: 0.00%  0 out of 252
+      { name:GET /categories }...........: 0.00%  0 out of 500
+      { name:GET /orders }...............: 15.50% 29 out of 187
+      { name:GET /orders/:id }...........: 0.00%  0 out of 21
+      { name:GET /products }.............: 0.00%  0 out of 500
+      { name:GET /products/:id }.........: 0.00%  0 out of 500
+      { name:GET /products/:id/stock }...: 0.00%  0 out of 500
+      { name:GET /search/products }......: 0.00%  0 out of 500
+      { name:GET /users/me }.............: 0.00%  0 out of 419
+      { name:POST /auth/login }..........: 1.17%  5 out of 424
+      { name:POST /auth/register }.......: 0.78%  2 out of 254
+      { name:POST /cart/items }..........: 0.00%  0 out of 378
+      { name:POST /orders }..............: 91.66% 231 out of 252
+    http_reqs............................: 4692   40.315925/s
+
+    EXECUTION
+    dropped_iterations...................: 9      0.077332/s
+    iteration_duration...................: avg=7.56s    min=1.63s   med=7.46s    max=12.94s   p(90)=10.01s   p(95)=10.64s  
+    iterations...........................: 923    7.930861/s
+    vus..................................: 3      min=0           max=90 
+    vus_max..............................: 109    min=100         max=109
+
+    NETWORK
+    data_received........................: 4.5 MB 39 kB/s
+    data_sent............................: 924 kB 7.9 kB/s
+
+
+
+
+running (1m56.4s), 000/109 VUs, 923 complete and 0 interrupted iterations
+compra      ✓ [ 100% ] 000/030 VUs  1m50s  0.27 iters/s
+minha_conta ✓ [ 100% ] 000/020 VUs  1m50s  0.22 iters/s
+navegacao   ✓ [ 100% ] 000/059 VUs  1m50s  0.39 iters/s
+time="2026-11-30T20:16:56-03:00" level=error msg="thresholds on metrics 'checkout_success_rate, checks, 
+http_req_duration{name:GET /products}, http_req_duration{name:GET /search/products}, http_req_failed, 
+http_req_failed{name:GET /orders}, http_req_failed{name:POST /auth/login}, http_req_failed{name:POST /orders}' have 
+been crossed"
